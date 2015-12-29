@@ -27,6 +27,8 @@ $ gitbook build
 ```
 ---
 
+![Preview Gitbook](https://www.dropbox.com/s/05f0upjlepq3bw0/preview_gitbook.png?dl=0)
+
 ## Estrutura
 
 ### Capítulos e sub-capítulos
