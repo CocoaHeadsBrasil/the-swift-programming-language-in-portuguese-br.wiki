@@ -25,7 +25,6 @@ Ele vai gerar um servidor local para os seus testes. Caso você queira gerar uma
 ```
 $ gitbook build
 ```
----
 
 ![Preview Gitbook](https://cloud.githubusercontent.com/assets/4513004/11879695/a3171faa-a4db-11e5-9beb-b803764fb4c8.png)
 
