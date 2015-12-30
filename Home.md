@@ -27,7 +27,7 @@ $ gitbook build
 ```
 ---
 
-![Preview Gitbook](https://www.dropbox.com/s/05f0upjlepq3bw0/preview_gitbook.png?dl=0)
+![Preview Gitbook](https://cloud.githubusercontent.com/assets/4513004/11879695/a3171faa-a4db-11e5-9beb-b803764fb4c8.png)
 
 ## Estrutura
 
